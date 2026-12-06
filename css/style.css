@@ -1,0 +1,247 @@
+
+/* IMPORTAÇÃO DAS FONTES */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap');
+
+/* IDENTIDADE VISUAL */
+
+:root {
+    --bege: #F4EFE4;
+    --marrom: #795B48;
+    --terracota: #B87052;
+    --sage: #A8B29A;
+
+    --fonte-principal: 'Libre Franklin', sans-serif;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--bege);
+    color: var(--marrom);
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: var(--bege);
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(121, 91, 72, 0.2);
+}
+
+.cabecalho .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--marrom);
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: var(--marrom);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--terracota);
+}
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    background-color: var(--sage);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.apresentacao h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--marrom);
+}
+
+.apresentacao p {
+    margin-bottom: 25px;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background-color: var(--terracota);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--marrom);
+}
+
+/* SEÇÕES */
+
+.sobre,
+.projetos,
+.atividades {
+    padding: 60px 0;
+}
+
+.sobre h2,
+.projetos h2,
+.atividades h2 {
+    margin-bottom: 20px;
+    color: var(--marrom);
+}
+
+.sobre p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.projetos {
+    background-color: #EAE2D4;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: var(--marrom);
+    color: var(--bege);
+    text-align: center;
+    padding: 25px 0;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .cabecalho .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .apresentacao {
+        padding: 65px 0;
+    }
+
+    .apresentacao h1 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* Apresentação inicial */
+.apresentacao-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.apresentacao-texto {
+    flex: 1;
+}
+
+.imagem-apresentacao {
+    height: 200px;    
+    width: auto;
+    object-fit: contain;
+}
+.imagem-apresentacao-1 {
+    height: 100px;    
+    width: auto;
+    object-fit: contain;
+}
+.icones {
+    height: 30px;    
+    width: auto;
+    object-fit: contain;
+}
+.dev {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+/* Adaptação para celulares */
+@media (max-width: 768px) {
+    .apresentacao-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .apresentacao-imagem img {
+        max-width: 280px;
+    }
+}
+.sobre-texto {
+    h1 {
+        font-size: 28px;
+        margin-bottom: 20px;
+        color: var(--marrom);
+        text-align: center;
+    }
+    p {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+}
+.pessoas {
+    h3 {
+        font-size: 24px;
+        margin-bottom: 10px;
+        color: var(--marrom);
+        text-align: justify;
+    }
+    h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: var(--marrom);
+        text-align: center;
+    }
+   
+    p {
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+}
